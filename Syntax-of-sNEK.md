@@ -24,13 +24,15 @@ A program consisting of just Atoms is completely valid in sNEK! It's just not me
 ### Function Definitions
 Function Definitions are of the format:
 ```
- (def func_name ((var1: typeOfVar) (var2:typeofVar) ...) 
+ (def func_name ((var1: typeOfVar) (var2:typeofVar) : return_type ...) 
     expr1
     ....
     exprn
   )
 ```
 where `expr1` to `exprn` is a basic sNEK expression as listed above.
+
+`return_type` can be replaced with the keyword `void` to signify that a function has no intended return value.
 
 Here's an example of a function that adds all integers from 0 to an integer n (inclusive):
 ```
@@ -41,6 +43,14 @@ Here's an example of a function that adds all integers from 0 to an integer n (i
 )
 ```
 
+To create a function that has no arguments, then it must follow the format: 
+```
+( def no_args void : return_type
+   expr1
+   ....
+   exprn
+)
+```
 ### Function Calls
 Function calls in sNEK are very similar to most other MLs, and of the format:
 ```
