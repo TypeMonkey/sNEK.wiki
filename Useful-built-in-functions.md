@@ -9,5 +9,5 @@ sNEK currently includes **9** built in functions:
 6. `toStr` : Can be given either one int or boolean. Returns the string representation of such value.
 7. `isBool` : Checks if a given value is a boolean, returns true if the value is a boolean, false if not.
 8. `isInt` : Checks if a given value is an integer, returns true if the value is an integer, false if not.
-8. `isStr` : Checks if a given value is a string, returns true if the value is a string, false if not.
-9. `type` : Given a value, it will return the string representation of that type.
+9. `isStr` : Checks if a given value is a string, returns true if the value is a string, false if not.
+10. `type` : Given a value, it will return the string representation of that type.
