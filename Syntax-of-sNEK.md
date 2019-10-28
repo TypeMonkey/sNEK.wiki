@@ -77,6 +77,8 @@ In the following scope, the variables `var1` , `var1` ,etc. are only accesible t
 
 If `var1` shares the same name with a variable outside this scope, the expressions `expr1` to `exprn` will prioritize referring to `var1` in the inner-most scope.
 
+**Note: ** `exprn` cannot be a function definition, or a type error will be thrown.
+
 ### Set Expressions
 A `set` expression allows us to change the value of a variable.
 
@@ -102,6 +104,8 @@ A while-loop executes as such:
 1. Execute condition. Check condition result.
 2. If result is `true`, execute `expr1` to `exprn` sequentially. If result is `false`, end the loop.
 3. Repeat 1.
+
+**Note: ** `exprn` cannot be a function definition, or a type error will be thrown.
 
 ### Conditionals
 Conditionals are of the format:
